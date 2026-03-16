@@ -1,0 +1,105 @@
+body{
+    background-color: rgb(242, 242, 242);
+}
+
+.logo img{
+    width: 100px;
+}
+
+.deliveryadd{
+    margin-top: -15px;
+}
+.location h5{
+    margin-left: -172px;
+    font-size: 15px;
+}
+.location p{
+    font-size: 13px;
+}
+.language img{
+    width: 30px;
+    height: 20px;
+}
+.account h5{
+    margin-top: -20px;
+    font-size: 15px;
+}
+.account p{
+    font-size: 13px;
+}
+
+.input{
+    width: 650px;
+}
+.group{
+    height: 40px;
+    margin-top: -9px;
+}
+.cart{
+    margin-left: 40px;
+}
+.cart i{
+    font-size: 30px;
+    margin-left: -40px;
+}
+.cart h5{
+    margin-top: -25px;
+    font-size: 17px;
+}
+
+.content i{
+    margin-top: 5px;
+    margin-left: 5px;
+}
+.content{
+    font-size: 15px;
+}
+.content1{
+    margin-left: 50px;
+}
+.content1 img{
+    width: 40px;
+    height: 40px;
+}
+.slider button{
+    margin-top: -280px;
+    
+}
+.slider span{
+    color: black;
+}
+.slider{
+    background: linear-gradient(to bottom, rgba(255,255,255,1) 30%,rgba(0,0,0,0) 100%);
+
+}
+#freedom{
+    
+    margin-top: -370px;
+}
+#freedom img{
+    height: 280px;
+ 
+}
+.card-text{
+    font-size: 12px;
+    font-weight: bold;
+}
+  
+
+#cards{
+    margin-left: 350px;
+    margin-top: -450px;
+}
+#card1{
+    z-index: 1;
+}
+/* #cards2{
+    margin-left: 350px;
+    margin-top: -470px;
+} */
+#freedom2 img{
+    height: 300px;
+}
+#image img{
+    width: 230px;
+}
